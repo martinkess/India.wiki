@@ -1,7 +1,11 @@
 #Welcome to the India wiki!
 
+## Open things to do:
+* Capture the "Other elections" table so we know what their historic assets/cases were
+
 ## Open idea to work on:
-* Also consider if person made it in to the cabinet or not. I suspect cabinet ministers will have lower crime stats but higher asset accumulation
+* Consider if person made it in to the cabinet or not. I suspect cabinet ministers will have lower crime stats but higher asset accumulation
+* Criminal history may be a better determinant based on how any other people running for your seat have criminal records
 
 ## Open issues to sort out:
 * Where do we get gender from
