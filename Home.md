@@ -6,6 +6,7 @@
 ## Open idea to work on:
 * Consider if person made it in to the cabinet or not. I suspect cabinet ministers will have lower crime stats but higher asset accumulation
 * Criminal history may be a better determinant based on how any other people running for your seat have criminal records
+* Similarly asset information as a ratio or other contestants (vs. 2nd richest? vs. top three richest average?) might be a better predictor
 
 ## Open issues to sort out:
 * Where do we get gender from
