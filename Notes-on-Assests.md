@@ -5,7 +5,7 @@
 ######TO DO:
 1. Scrape by i) asset type and sub-details. (Important for matching to company data) & ii) ownership
 MK: Anne, I think I know how to do it, at least for 2014, for "Bond and Debentures". I tried the following code:
-def inv_companies(cand_id):
+    def inv_companies(cand_id):
     dict_holdings = {}
     list_persons = ['self','spouse','dependent1','dependent2','dependent3']
     for person in list_persons:
