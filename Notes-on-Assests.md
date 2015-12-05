@@ -25,3 +25,7 @@ def inv_companies(cand_id):
 
 Need to fix location of suplot title:
 
+3. Questions for Giri: 
+
+-on working with imbalanced data
+-log transformation of income data + normalization? 
